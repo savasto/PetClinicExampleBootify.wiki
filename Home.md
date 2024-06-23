@@ -18,6 +18,10 @@ we can edit
 
 We can use DB of the choice, at this case H2 embedded:
 
+![appProperties](https://github.com/savasto/PetClinicExampleBootify/assets/95971050/e56d1db6-6454-4642-86cb-da415371c50a)
+
+
+
 ![owners](https://github.com/savasto/PetClinicExampleBootify/assets/95971050/fe6f5437-b251-43cd-bad3-4bcb3564a524)
 ![pets](https://github.com/savasto/PetClinicExampleBootify/assets/95971050/f9f32b5e-2dc8-4224-b869-76465fae989e)
 ![vets](https://github.com/savasto/PetClinicExampleBootify/assets/95971050/9388c858-9a8b-41ed-94f3-c8362521c70a)
